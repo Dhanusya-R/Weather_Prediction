@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment Variables
+.env
+
+# IDE Files
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Python Packaging
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# TensorFlow / Keras Model Files
+*.h5
+*.keras
+saved_model/
+checkpoints/
+
+# Machine Learning Outputs
+runs/
+outputs/
+results/
+models/
+
+# Dataset Files (optional if large)
+data/
+datasets/
+
+# Temporary Files
+*.tmp
+*.bak
+
+# Cache
+.cache/
